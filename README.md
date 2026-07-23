@@ -1,4 +1,8 @@
-## Hi there 👋
+## Hi there, I'm ouyangxiu
+
+## 🚀 关于我
+- 🔭 目前正在做AI辅助工具开发
+- 🌱 正在学习codex及使用
 
 <!--
 **ouyangxiu-opc/ouyangxiu-opc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
